@@ -32,7 +32,7 @@ To build the fica Dynamic-link library on windows, open the solution on visual s
 
 Right click on the `fica` project on Solution Explorer and click on `Build`.
 
-This generate a subdirectory on the directory that contains ``fica.sln`` named Release, there you'll find ``fica.dll``
+This generates a subdirectory on the directory that contains ``fica.sln`` named Release, there you'll find ``fica.dll``
 
 ## API Documentation
 
