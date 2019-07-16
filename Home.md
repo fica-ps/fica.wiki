@@ -36,4 +36,4 @@ This generate a subdirectory on the directory that contains ``fica.sln`` named R
 
 ## API Documentation
 
-The API documentation can be found [here]()
+The API documentation can be found [here](https://github.com/fica-ps/fica/wiki/API-Documentation)
