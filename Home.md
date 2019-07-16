@@ -1,3 +1,7 @@
 Welcome to the fica wiki!
 
-Prerequisites
+* Prerequisites
+
+* Getting Started
+
+* API Documentation
