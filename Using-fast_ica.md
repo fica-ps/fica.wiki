@@ -6,7 +6,7 @@ Matrix fast_ica(Matrix dataset, Matrix ini_weights, Matrix white_mat, ICA_Params
 The simplest way to use is with default parameters
 
 ```C
-Matrix dataset =//... initialize the matrix
+Matrix dataset =//... initialize the matrix;
 fast_ica(dataset, NULL, NULL, default_ica_parameters());
 ```
 In this case the ``fast_ica`` will use logcosh as a contrast function with no scaling, generate weights randomly, with a convergence tolerance of 0.0001 and PCA as a whitening method.
