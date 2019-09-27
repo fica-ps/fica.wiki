@@ -38,3 +38,24 @@ PCA for false for Principal Component Analysis whitening, ZCA or true for Zero-p
 ```
 
 * LOGCOSH or 0 to use a logcosh function derivatives, EXPONENTIAL or 1 to use exponential funcion derivatives.
+
+It's also possible to use default parameters with the number of componenents depending on a certain dataset matrix:
+
+```C
+ICA_Params default_ica_params(Matrix dataset); 
+```
+
+This will return the following structure:
+
+```C
+ICA_Params {
+            cols(m), // number of components equal to the number of columns
+            0.0001,
+            1.0,
+            100,
+            PCA,
+            LOGCOSH,
+            false,
+            NULL
+}
+```
